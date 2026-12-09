@@ -6,12 +6,12 @@
     {
       "id": "advanced-network-utilities",
       "name": "Advanced Network Utilities",
-      "description": "A Windows toolkit for inspecting and troubleshooting your network connection.",
+      "description": "Peralatan windows untuk scan atau memonitoring jaringan secara lanjutan",
       "platform": "windows",
       "category": "Networking",
       "version": "1.0.0",
       "fileSize": "46.3 MB",
-      "releaseDate": "2026-11-27",
+      "releaseDate": "27-11-2026",
       "status": "available",
       "fileName": "advanced-network-utilities.exe",
       "downloadUrl": "https://github.com/Dawredos/ANU/releases/download/v1.0.0/ANU.Advanced.Network.Utilities.exe",
@@ -19,6 +19,22 @@
       "changelog": ["Rilis Awal"],
       "requirements": ["Windows 10 atau lebih baru"]
     },
+    {
+      "id": "myturing",
+      "name": "MyTuring",
+      "description": "Teman perjalanan jauhmu mengobrol tanpa halangan kapanpun dan dimana saja",
+      "platform": "android",
+      "category": "Adventure",
+      "version": "1.2.0",
+      "fileSize": "47.73 MB",
+      "releaseDate": "09-12-2026",
+      "status": "available",
+      "fileName": "MyTuring.apk",
+      "downloadUrl": "https://github.com/Dawredos/Turing/releases/download/v1.2.0/MyTuring.apk",
+      "icon": "🏍️",
+      "changelog": ["Rilis Awal"],
+      "requirements": ["Android 10+ atau lebih baru"]
+    }
     {
       "id": "tabungan-assaku",
       "name": "Tabungan Assaku",
