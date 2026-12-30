@@ -20,7 +20,7 @@
       "requirements": ["Windows 10 atau lebih baru"]
     },
     {
-      "id": "myturing2",
+      "id": "myturing1",
       "name": "MyTuring",
       "description": "Komunikasi antar rider dan memantau status rombongan touring mu menjadi lebih asik dengan versi 1.3.0",
       "platform": "android",
@@ -36,7 +36,7 @@
       "requirements": ["Android 10+ atau lebih baru"]
     },
     {
-      "id": "myturing1",
+      "id": "myturing2",
       "name": "MyTuring",
       "description": "Teman perjalanan jauhmu mengobrol tanpa halangan kapanpun dan dimana saja dengan versi 1.2.0",
       "platform": "android",
