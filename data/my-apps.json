@@ -20,7 +20,7 @@
       "requirements": ["Windows 10 atau lebih baru"]
     },
     {
-      "id": "myturing",
+      "id": "myturing1",
       "name": "MyTuring",
       "description": "Teman perjalanan jauhmu mengobrol tanpa halangan kapanpun dan dimana saja",
       "platform": "android",
@@ -33,6 +33,22 @@
       "downloadUrl": "https://github.com/Dawredos/Turing/releases/download/v1.2.0/MyTuring.apk",
       "icon": "🏍️",
       "changelog": ["Rilis Awal"],
+      "requirements": ["Android 10+ atau lebih baru"]
+    },
+    {
+      "id": "myturing2",
+      "name": "MyTuring",
+      "description": "Komunikasi antar rider dan memantau status rombongan touring mu menjadi lebih asik",
+      "platform": "android",
+      "category": "Adventure",
+      "version": "1.3.0",
+      "fileSize": "46.00 MB",
+      "releaseDate": "2026-12-30",
+      "status": "available",
+      "fileName": "MyTuring.apk",
+      "downloadUrl": "https://github.com/Dawredos/Turing/releases/download/v1.3.0/MyTuring.apk",
+      "icon": "🏍️",
+      "changelog": ["Optimalisasi dan Penambahan Fitur"],
       "requirements": ["Android 10+ atau lebih baru"]
     },
     {
